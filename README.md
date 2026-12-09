@@ -10,7 +10,7 @@ stock levels, suppliers, and sales records.
 - Sales data handling
 
 ## Technologies Used
-- SQL (MySQL / PostgreSQL / Oracle — specify yours)
+- MySQL
 - ER Diagram
 - Relational Database Design
 
